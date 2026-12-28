@@ -319,8 +319,8 @@ Updated: 2025-09-15
 | Bucket | Count |
 |--------|-------|
 | Active | 0 |
-| Recent | 1 |
-| Stale | 8 |
+| Recent | 0 |
+| Stale | 9 |
 | Archived | 0 |
 
 ### Top contributors
